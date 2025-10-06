@@ -1,0 +1,47 @@
+/*
+Responsive web Design: thiết kế web thích ứng với tất cả thiết bị( dựa theo kích thước màn hình)
+Nếu muốn dựa theo thiết bị --> dùng Adaptive
+Breakpoint: Điêmr tọa độ mà tại đó giao diện sẽ bị thay đổi
+-1400px
+1200px
+-992px -->*
+-768px--->*
+-576px
+Media Queries : cú pháp css cho phép áp dụng breadkpoint để triển khai Responsive
+@media sreen and (max-width: 1399.98px){
+        Selector{
+            Thuoctinh: giatri;
+        }
+}
+
+@media sreen and (max-width: 1199.98px){
+        Selector{
+            Thuoctinh: giatri;
+        }
+}
+
+@media sreen and (max-width: 991.98px){
+        Selector{
+            Thuoctinh: giatri;
+        }
+}
+        @media sreen and (max-width: 768.98px){
+        Selector{
+            Thuoctinh: giatri;
+        }
+}
+        @media sreen and (max-width: 576.98px){
+        Selector{
+            Thuoctinh: giatri;
+        }
+}
+*/
+body{
+    color: red;
+}
+
+@media screen and (max-width: 991.98px) {
+        body {
+            background: green;
+        }
+}

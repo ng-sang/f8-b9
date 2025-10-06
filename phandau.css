@@ -1,0 +1,900 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    outline: 0;
+    border: 0;
+}
+html{
+    font-size: 10px;
+}
+body{
+    position: absolute;
+    font-size: 1.6rem;
+    line-height: 1.5;
+    color: black;
+     
+     width: 100%;
+     height: 100%;
+     
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container{
+   border: 1px solid black;
+    position: relative;
+    width:  100%;
+    height: 100%;
+    margin: auto;
+    padding: 15px 0; 
+    background-size: cover ;
+    background-image: url("https://hoanganf8.github.io/htmlcss_project02/image/landing-background.jpg");
+    
+}
+.container .tagdieuhuong{
+    display: block;
+    position: relative;
+    width: 500px;
+    height: 500px;
+    top: 15%;
+    left: 15%;
+    justify-content: center;
+    
+}
+.container .tagdieuhuong .thelogo{
+   position: absolute;
+    width: 100%;
+    left: 230px;
+    align-items: center;
+}
+.container .tagdieuhuong .thelogo .logo{
+    fill: white;
+    display: block;
+    
+}
+
+.container .tagdieuhuong .hh2{
+     position: relative;
+     display: flex;
+    justify-content: center;
+    top: 15%;
+    font-size: 2.5rem;
+    font-weight: 500;
+   
+        text-transform: uppercase;
+        font-family: Rajdhani, sans-serif;
+    line-height: 1em;
+    color: white;
+}
+.container .tagdieuhuong h1{
+    position: relative;
+    justify-content: center;
+    display: flex;
+    margin-top: 70px;
+    font-family: Titillium Web, sans-serif;
+    font-size: 8rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: white;
+}
+.button{
+    z-index: 5;
+ width: 200px;
+ height: 50px;
+ 
+ display: flex;
+ position: absolute;
+ justify-content: center;
+ align-items: center;
+ top: 400px;
+ left: 150px;
+ border-radius: 9px;
+ outline: none;
+ border: 1px solid white;
+ font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 54px;
+        font-family: Rajdhani, sans-serif;
+}
+
+
+.button .nut-login{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    border-radius: 9px 0 0 9px;
+    transition: 0.5s;
+}
+.button .nut-register{
+    position: absolute;
+    top: 0;
+    right:  0;
+    width: 100px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 9px 9px 0;
+    transition: 0.5s;
+}
+.container .tag-login{
+    position: absolute;
+    width: 400px;
+    height: 500px;
+    background: white;
+    top: 10%;
+    right: 23%;
+    z-index: 99;
+    opacity: 1;
+    border-radius: 15px;
+    transition: all 1s;
+}
+.container .tag-login img{
+ width: 150px;
+ height: 150px;
+ position: absolute;
+ top:-15%;
+ left: -15%;
+}
+.container .tag-login h2{
+    position: relative;
+    top: 20px;
+        font-size: 1.625rem;
+    text-align: center;
+        font-weight: 700;
+        color: #3e3f5e;
+    font-family: Rajdhani, sans-serif;
+    line-height: 1em;
+    margin: 0;
+    color: #3e3f5e;
+}
+.container .tag-login .form-dangnhap{
+    position:absolute;
+    top:15%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.container .tag-login .form-dangnhap #name1{
+    border-radius: 9px;
+       font-size: 1rem;
+    font-weight: 700;
+    width: 300px;
+    height: 40px;
+    border: 1px solid black;
+    outline: none;
+    
+}
+.container .tag-login .form-dangnhap .o1{
+    background: white;
+    width: auto;
+    height: auto;
+    position: absolute;
+    top: 15px;
+    left: 60px;
+    display: flex;
+    margin: 0;
+    color: #3e3f5e;
+    line-height: 1em;
+    color: #adafca;
+    font-size: 1rem;
+    font-weight: 600;
+    pointer-events: none;
+    justify-content: center;
+    align-items: center;
+    font-family: Rajdhani, sans-serif;
+    transition:all 1s;
+}
+
+.container .tag-login .form-dangnhap #mk1{
+    position: relative;
+    border-radius: 9px;
+       font-size: 1rem;
+    font-weight: 700;
+    width: 300px;
+    height: 40px;
+    border: 1px solid black;
+    outline: none;
+    top: 50px;
+    
+}
+.container .tag-login .form-dangnhap .o2{
+    background: white;
+    width: auto;
+    height: auto;
+    position: absolute;
+    top: 105px;
+    left: 60px;
+    display: flex;
+    margin: 0;
+    color: #3e3f5e;
+    line-height: 1em;
+    color: #adafca;
+    font-size: 1rem;
+    font-weight: 600;
+    pointer-events: none;
+    justify-content: center;
+    align-items: center;
+    font-family: Rajdhani, sans-serif;
+    transition:all 1s;
+}
+
+.container .tag-login .form-dangnhap .Remember{
+    position: absolute;
+    top: 170px;
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+    height: 40px;
+    
+    align-items: center;
+    
+}
+.container .tag-login .form-dangnhap .Remember span{
+    display: block;
+    
+}
+.container .tag-login .form-dangnhap .Remember .span1{
+    color: black;
+    display: block;
+    position: relative;
+    top: -5%;
+    left: 10%;
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 22px;
+    cursor: pointer;
+    font-family: Rajdhani, sans-serif;
+}
+.container .tag-login .form-dangnhap .Remember .span1::before{
+    content: "";
+        border-radius: 25%;
+    display: flex;
+    width: 20px;
+    height: 20px;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    position: absolute;
+    font-size: 20px;
+     top: 0px;
+     left: -22px;
+     transition: all 0.5s;
+}
+.container .tag-login .form-dangnhap .Remember .span2 {
+       color: #adafca;
+     font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 22px; 
+    font-family: Rajdhani, sans-serif;
+    text-decoration: none;
+}
+
+.container .tag-login .form-dangnhap button{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    top: 150px;
+    width: 300px;
+    height: 50px;
+    align-items: center;
+    border-radius: 9px;
+   background:  rgb(26, 22, 154);
+    cursor: pointer;
+    transition: all 0.7s;
+    color:white;
+    font-size: 1.4rem;
+    font-weight: 700;
+
+}
+
+.container .tag-login .form-dangnhap p{
+    width: 100%;
+   color: #3e3f5e;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-align: center;
+    position: relative;
+    font-family: Rajdhani, sans-serif;
+    line-height: 1em;
+    top: 180px;
+}
+.container .tag-login .form-dangnhap p::before{
+    content: "";
+    width: 70px;
+    height: 2px;
+    background-color: #eaeaf5;
+    left: 30px;
+    top: 5px;
+    position: absolute;
+
+}
+.container .tag-login .form-dangnhap p::after{
+    content: "";
+    width: 70px;
+    height: 2px;
+    background-color: #eaeaf5;
+    right:  30px;
+    top: 5px;
+    position: absolute;
+
+}
+
+.container .tag-login .theicon{
+    display: flex;
+     position: absolute;
+      width: 400px; 
+      height: 50px;
+       top: 350px;
+       left: 0;
+       align-items: center;
+       justify-content: center;
+       gap: 10px;
+}
+.container .tag-login .theicon .fb{
+     position: relative;
+    background: blue;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white ;
+    border-radius: 5px;
+     top:0%;
+    transition: all 0.5s;
+}
+.container .tag-login .theicon .chimxanh{
+    background: aqua;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white ;
+    border-radius: 5px;
+    position: relative;
+     top:0%;
+    transition: all 0.5s;
+}
+.container .tag-login .theicon .the-rieng {
+    background: rebeccapurple;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white ;
+    border-radius: 5px;
+    position: relative;
+     top:0%;
+    transition: all 0.5s;
+}
+.container .tag-login .theicon .ytb{
+    background: red;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white ;
+    border-radius: 5px;
+    position: relative;
+    top:0%;
+    transition: all 0.5s;
+}
+
+
+.container .tag-register{
+    position: absolute;
+    width: 400px;
+    height: 100%;
+    background: white;
+    top: 0;
+     right: 23%;
+    z-index: 98;
+    transition: all 1s;
+}
+.container .tag-register img{
+ width: 150px;
+ height: 150px;
+ position: absolute;
+ top:-5%;
+ left: -15%;
+}
+.container .tag-register h2{
+    position: relative;
+    top: 70px;
+        font-size: 1.625rem;
+    text-align: center;
+        font-weight: 700;
+        color: #3e3f5e;
+    font-family: Rajdhani, sans-serif;
+    line-height: 1em;
+    margin: 0;
+    color: #3e3f5e;
+}
+.container .tag-register .form-register{
+    position:absolute;
+    top:15%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.container .tag-register .form-register #name2{
+    border-radius: 9px;
+       font-size: 1rem;
+    font-weight: 700;
+    width: 300px;
+    height: 40px;
+    border: 1px solid black;
+    outline: none;
+    
+}
+.container .tag-register .form-register .o3{
+    background: white;
+    width: auto;
+    height: auto;
+    position: absolute;
+    top: 15px;
+    left: 60px;
+    display: flex;
+    margin: 0;
+    color: #3e3f5e;
+    line-height: 1em;
+    color: #adafca;
+    font-size: 1rem;
+    font-weight: 600;
+    pointer-events: none;
+    justify-content: center;
+    align-items: center;
+    font-family: Rajdhani, sans-serif;
+    transition:all 1s;
+}
+
+.container .tag-register .form-register #mk2{
+    position: relative;
+    border-radius: 9px;
+       font-size: 1rem;
+    font-weight: 700;
+    width: 300px;
+    height: 40px;
+    border: 1px solid black;
+    outline: none;
+    top: 50px;
+    
+}
+.container .tag-register .form-register .o4{
+    background: white;
+    width: auto;
+    height: auto;
+    position: absolute;
+    top: 105px;
+    left: 60px;
+    display: flex;
+    margin: 0;
+    color: #3e3f5e;
+    line-height: 1em;
+    color: #adafca;
+    font-size: 1rem;
+    font-weight: 600;
+    pointer-events: none;
+    justify-content: center;
+    align-items: center;
+    font-family: Rajdhani, sans-serif;
+    transition:all 1s;
+}
+
+.container .tag-register .form-register #name3{
+    border-radius: 9px;
+       font-size: 1rem;
+    font-weight: 700;
+    width: 300px;
+    height: 40px;
+    border: 1px solid black;
+    outline: none;
+    position: absolute;
+    top: 170px;
+    
+}
+.container .tag-register .form-register .o5{
+    background: white;
+    width: auto;
+    height: auto;
+    position: absolute;
+    top: 185px;
+    left: 60px;
+    display: flex;
+    margin: 0;
+    color: #3e3f5e;
+    line-height: 1em;
+    color: #adafca;
+    font-size: 1rem;
+    font-weight: 600;
+    pointer-events: none;
+    justify-content: center;
+    align-items: center;
+    font-family: Rajdhani, sans-serif;
+    transition:all 1s;
+}
+
+.container .tag-register .form-register #mk3{
+    position: relative;
+    border-radius: 9px;
+       font-size: 1rem;
+    font-weight: 700;
+    width: 300px;
+    height: 40px;
+    border: 1px solid black;
+    outline: none;
+    top: 180px;
+    
+}
+.container .tag-register .form-register .o6{
+    background: white;
+    width: auto;
+    height: auto;
+    position: absolute;
+    top: 275px;
+    left: 60px;
+    display: flex;
+    margin: 0;
+    color: #3e3f5e;
+    line-height: 1em;
+    color: #adafca;
+    font-size: 1rem;
+    font-weight: 600;
+    pointer-events: none;
+    justify-content: center;
+    align-items: center;
+    font-family: Rajdhani, sans-serif;
+    transition:all 1s;
+}
+
+.container .tag-register .form-register .Remember1{
+    position: absolute;
+    top: 350px;
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+    height: 40px;
+    align-items: center;
+    
+}
+.container .tag-register .form-register .Remember1 .span3{
+    display: block;
+    
+}
+.container .tag-register .form-register .Remember1 .span3{
+    color: black;
+    display: block;
+    position: relative;
+    top: -5%;
+    left: 10%;
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 22px;
+    cursor: pointer;
+    font-family: Rajdhani, sans-serif;
+}
+.container .tag-register .form-register .Remember1 .span3::before{
+    content: "";
+        border-radius: 25%;
+    display: flex;
+    width: 20px;
+    height: 20px;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    position: absolute;
+    font-size: 20px;
+     top: 0px;
+     left: -22px;
+     transition: all 0.5s;
+}
+.container .tag-register .form-register button{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    top: 300px;
+    width: 300px;
+    height: 50px;
+    align-items: center;
+    border-radius: 9px;
+    background:  rgb(26, 22, 154);
+    cursor: pointer;
+    transition: all 0.7s;
+    color:white;
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-align: center;
+
+}
+.container .tag-register .form-register p{
+    position: relative;
+    top: 350px;
+    width: 380px;
+    font-size: 1.3rem;
+    line-height: 1.7142857143em;
+    font-weight: 500;
+    color: #3e3f5e;
+    font-family: Rajdhani, sans-serif;
+}
+.container .tag-register .form-register p a{
+    color: rgb(9, 142, 124);
+}
+
+
+
+
+
+.container #nhapnha:checked ~ .tagdieuhuong .button .nut-login{
+   background: white;
+  pointer-events: none;  
+}
+.container #nhapnha:checked ~ .tag-login{
+    opacity: 1;
+}
+.container #nhapnha1:checked ~ .tagdieuhuong .button .nut-register{
+    background-color: white;
+  pointer-events: none;
+}
+/* hiệu ứng chuyển thẻ*/
+.container #nhapnha1:checked ~ .tag-login{
+    opacity: 0;
+    right: 0%;
+}
+.container #nhapnha1:checked ~ .tag-register{
+    opacity: 1;
+    right: 23%;
+}
+.container #nhapnha:checked ~ .tag-register{
+    opacity: 0;
+    right: 0%;
+}
+
+/* hiệu ứng input thẻ-login*/
+.container .form-dangnhap #name1:focus  {
+    border: 1px solid ;
+        border-color:  rebeccapurple;
+       
+}
+
+
+#name1:focus ~ .o1,
+#name1:not(:placeholder-shown) ~ .o1 {
+  top: -4px;
+  
+}
+
+.container .form-dangnhap #mk1:focus  {
+    border: 1px solid ;
+        border-color:  rebeccapurple;
+       
+}
+
+
+#mk1:focus ~ .o2,
+#mk1:not(:placeholder-shown) ~ .o2 {
+  top: 85px;
+  
+}
+
+/* hiệu ứng input thẻ-re*/
+.container .form-register #name2:focus  {
+    border: 1px solid ;
+        border-color:  rebeccapurple;
+       
+}
+
+
+#name2:focus ~ .o3,
+#name2:not(:placeholder-shown) ~ .o3 {
+  top: -4px;
+  
+}
+
+.container .form-dangnhap #mk2:focus  {
+    border: 1px solid ;
+        border-color:  rebeccapurple;
+       
+}
+
+
+#mk2:focus ~ .o4,
+#mk2:not(:placeholder-shown) ~ .o4 {
+  top: 85px;
+  
+}
+.container .form-register #name3:focus  {
+    border: 1px solid ;
+        border-color:  rebeccapurple;
+       
+}
+
+
+#name3:focus ~ .o5,
+#name3:not(:placeholder-shown) ~ .o5 {
+  top: 165px;
+  
+}
+
+.container .form-dangnhap #mk3:focus  {
+    border: 1px solid ;
+        border-color:  rebeccapurple;
+       
+}
+
+
+#mk3:focus ~ .o6,
+#mk3:not(:placeholder-shown) ~ .o6 {
+  top: 255px;
+  
+}
+/*hieu ứng check-tag-login*/
+ #cccc:checked ~  .span1::before{
+    
+    content: " x" ;
+    background: red;
+}
+.container .tag-login .form-dangnhap .Remember .span2:hover{
+    color: aqua;
+}
+.container .tag-login .form-dangnhap button:hover{
+    background:  rgb(14, 165, 165);
+}
+/*hieu ứng check-tag-quen mật khẩu*/
+ #cccc1:checked ~  .span3::before{
+    
+    content: " x" ;
+    background: red;
+}
+.container .tag-register .form-register .Remember1 .span3:hover{
+    color: aqua;
+}
+
+.container .tag-register .form-register button:hover{
+    background:  rgb(14, 165, 165);
+}
+
+
+/*hieu ứng 4icon*/
+.container .tag-login .theicon .fb:hover {
+    top:-7px;
+}
+.container .tag-login .theicon .chimxanh:hover {
+    top:-7px;
+}
+.container .tag-login .theicon .the-rieng:hover {
+    top:-7px;
+}
+.container .tag-login .theicon .ytb:hover {
+    top:-7px;
+}
+
+.container .tag-register .form-register p a:hover{
+    color: rgb(159, 14, 21);
+}
+
+.container .tagdieuhuong p {
+
+color: white; font-size: 2rem;
+                    line-height: 1.3333333333em;
+                    font-weight: 500;
+                        font-family: Rajdhani, sans-serif;
+                        position: relative;
+                    justify-content: center;
+                    display: flex;
+                    align-items: center; 
+                    text-align: center;
+              
+}
+@media screen and (max-width: 1364.98px) {
+   
+    .container .tagdieuhuong{
+        top:20px;
+        left: 400px;
+    }
+    .container .tagdieuhuong p{
+        display: none;
+    }
+    .button{
+    top: 250px;
+}
+  .container .tag-login{
+    top:35%;
+    left: 450px;
+    
+  }
+  .container .tag-register{
+    top:35%;
+    left: 450px;
+    height: 700px;
+  }
+  
+
+  }
+@media screen and (max-width: 991.98px) {
+   
+    .container .tagdieuhuong{
+        top:60px;
+        left: 250px;
+    }
+    .container .tagdieuhuong p{
+        display: none;
+    }
+    .button{
+    top: 220px;
+}
+  .container .tag-login{
+    top:35%;
+    left: 300px;
+    
+  }
+  .container .tag-register{
+    top:35%;
+    left: 300px;
+    height: 700px;
+  }
+  }
+
+ @media screen and (max-width: 768.98px) {
+   
+    .container .tagdieuhuong{
+        top:20px;
+        left: 400px;
+    }
+    .container .tagdieuhuong p{
+        display: none;
+    }
+    .button{
+    top: 250px;
+}
+  .container .tag-login{
+    top:35%;
+    left: 450px;
+    
+  }
+  .container .tag-register{
+    top:35%;
+    left: 450px;
+    height: 700px;
+  }
+  }
+  @media screen and (max-width: 576.98px) {
+   
+    .container .tagdieuhuong{
+        top:20px;
+        left: 400px;
+    }
+    .container .tagdieuhuong p{
+        display: none;
+    }
+    .button{
+    top: 250px;
+}
+  .container .tag-login{
+    top:35%;
+    left: 450px;
+    
+  }
+  .container .tag-register{
+    top:35%;
+    left: 450px;
+    height: 700px;
+  }
+  }

@@ -1,0 +1,43 @@
+.box{
+    width: 400px;
+    height: 400px;
+    border: 1px solid red ;
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box span{
+    display: block;
+    width: 250px;
+    height: 250px;
+    background:  green;
+    transition: all 0.4s ease;
+    position: ;
+    
+}
+.box:hover span{
+    transform: translate(100px,100px);
+    
+}
+/*
+transition: thay đổi hình dạng ban đầu của thẻ html
+cú pháp: transform: giá trị
+- rotate(góc): xay phần tử theo trục Z
+-rotateX(góc): xoay theo trục X
+-rotateY(góc): xoay theo trục Y
+
+-scale(x,y):phóng to ,thu nhỏ theo trục X,Y
+-scaleX(): theo trục x
+-scaleY():theo trục Y
+
+-skew(x,y): nghiêng theo trục x,y
+-translate(x,y): dịch chuyển phần tử theo trục X,Y, 
+theo chính nó
+-position: phần trăm theo thẻ cha
+-các thuộc tính bổ sung:
+-rotate: value --> tương tự transform: rotate(value)
+-scale: x,y --> tương tự transform: csale(x,y)
+-translate: x y --> tương tự  transform: translate(x,y)
+transform-origi--> chọn vị trí của trục( mực định ở trung tâm)
+*/

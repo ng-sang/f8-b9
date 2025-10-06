@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="check.css">
+    <style>
+        body{
+           position: relative; 
+        }
+       div{
+        position: relative;
+       }
+        .check::before{
+            position: absolute;
+            content: "";
+            display: block;
+            width: 20px;
+            height: 20px;
+            padding-right: 5px;
+            background: red ;
+
+        }
+        .check{
+            position: relative;
+            display: block;
+            top: 5%;
+            
+            background-color: yellow;
+        }
+        .icon{
+            display: block;
+            width: 50px;
+            height: 10px;
+            opacity: 0;
+        }
+        #thecheck:checked ~ .icon{
+           
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div style=" background-color: rebeccapurple;height: 300px;width: 500px;">
+      <label >
+        <input type="checkbox" id="thecheck" >
+        <span class="icon">&#10003;</span>
+        <span class="check">sang</span>
+      </label> 
+       
+        
+    </div>
+</body>
+</html>
